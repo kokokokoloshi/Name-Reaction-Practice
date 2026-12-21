@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">有机反应卡</string>
+    <string name="nav_review">背诵</string>
+    <string name="nav_catalog">图鉴</string>
+    <string name="nav_quiz">测验</string>
+    <string name="nav_profile">我的</string>
+    <string name="book_reference_caption">源自《有机人名反应、试剂与规则》第二版</string>
+    <string name="search_placeholder">搜索中英文名、拼音、试剂或条件</string>
+    <string name="action_flip_card">点击卡片查看反应通式与解析</string>
+    <string name="action_flip_back">点击返回正面</string>
+    <string name="review_done_title">今日复习已完成</string>
+    <string name="review_done_subtitle">记忆巩固需要节奏，继续加练新反应或来一组自测吧。</string>
+    <string name="action_practice_more">加练新反应</string>
+    <string name="action_start_quiz">开启测验</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_bookmark_add">收藏反应</string>
+    <string name="cd_bookmark_remove">取消收藏</string>
+    <string name="cd_clear_search">清空搜索</string>
+    <string name="cd_review_banner">有机化学封面纹理横幅</string>
+    <string name="cd_review_complete_art">完成复习插画</string>
+</resources>

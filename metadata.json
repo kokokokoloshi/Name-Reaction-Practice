@@ -1,0 +1,6 @@
+{
+  "name": "有机反应卡",
+  "description": "基于《有机人名反应、试剂与规则》（第二版）打造的离线有机人名反应背诵、图鉴检索、华人贡献专题与多题型测验学习应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
